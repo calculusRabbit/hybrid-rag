@@ -1,0 +1,132 @@
+{
+  "review_scope": "All 30 synthetic cases checked against stored source text by an assistant, not a human. Eleven cases corrected for ambiguity, tautology, unsupported reference, temporal context, or inadequate evidence. No cases dropped based on retrieval performance. Development set, not held out.",
+  "corpus": "services/rag/data/filtered/wsu_pages_clean.json",
+  "changes": [
+    {
+      "original_case_id": "51ea7646286078b59d61",
+      "case_id": "7c43ec9d1f115e069c43",
+      "before": {
+        "question": "What should students planning to transfer to WSU do first?"
+      },
+      "after": {
+        "question": "What first step does the Fairmount College of Liberal Arts and Sciences recommend to students planning to transfer to WSU?"
+      }
+    },
+    {
+      "original_case_id": "c42e714c162e9b6517c3",
+      "case_id": "bde6d3367ef95ef737bd",
+      "before": {
+        "question": "What is the size of all Wichita State University diplomas?"
+      },
+      "after": {
+        "question": "What dimensions does the stored WSU registrar page list for certificate, bachelor's, master's and PhD diplomas?"
+      }
+    },
+    {
+      "original_case_id": "0c35955c6648763ccdf2",
+      "case_id": "dc8de0fa724be0227e0d",
+      "before": {
+        "question": "What are the phone numbers for the WSU Assistant Director's office?",
+        "reference_answer": "Two phone numbers"
+      },
+      "after": {
+        "question": "What phone numbers does the WSU Industrial Assessment Center list for assistant directors Mehmet Bayram Yildirim and Deepak Gupta?",
+        "reference_answer": "(316) 978-3426 and (316) 978-7758"
+      }
+    },
+    {
+      "original_case_id": "c41d9cae5e144c0dc19f",
+      "case_id": "7a061a57be1ab5828359",
+      "before": {
+        "question": "What percentage of complaints in 2020 were related to refunds?"
+      },
+      "after": {
+        "question": "According to the 2021 Airline Quality Rating article, what percentage of 2020 complaints to the Department of Transportation concerned refunds?"
+      }
+    },
+    {
+      "original_case_id": "d43557e31ad4eb1d5b40",
+      "case_id": "2f871c859bcd337b25e4",
+      "before": {
+        "question": "How many Rudd Scholars are studying at Wichita State University in total?"
+      },
+      "after": {
+        "question": "According to the 2022 announcement welcoming 16 new Rudd Scholars, what total number of Rudd Scholars studying at WSU did this bring?"
+      }
+    },
+    {
+      "original_case_id": "e1d0bc76fc56c9bcd373",
+      "case_id": "e1d0bc76fc56c9bcd373",
+      "before": {
+        "supporting_quote": "They record their endeavors in papers that not only analyze the work individually, but also contextualize and contrast it with previous studies conducted in the field."
+      },
+      "after": {
+        "supporting_quote": "The McNair Research Journals represent the culmination of our Scholars' annual research."
+      }
+    },
+    {
+      "original_case_id": "ad5d3243e6a194413e22",
+      "case_id": "a84b95cb1826958c218a",
+      "before": {
+        "question": "What year did the virtual version of the Geology Field Camp start being developed?",
+        "reference_answer": "five years ago"
+      },
+      "after": {
+        "question": "According to the 2020 article about Will Parcell's virtual geology field camp, how long before that article had he started working on an online version?",
+        "reference_answer": "Five years before the article"
+      }
+    },
+    {
+      "original_case_id": "a8be2c74a8b85f9b12cf",
+      "case_id": "c7205d77632ff8e934c8",
+      "before": {
+        "question": "What software is available in the Experiential Engineering 340 lab?",
+        "reference_answer": "Abaqus 6.13, Adams 2014, Catia, COMSOL 4.4, Factory Talk 4.00.01, FileZilla, GIMP, IBM SPSS Statistics 23, Igor Pro, IIS 10.0 Express, Inkscape 0.92.1, Java 8, Keil uVision 4, LabTech, LibreOffice 5.3.1.2, LS-Dyna, LSPrePost 4.2, MADYMO 7.6, MATLAB R2016b w/Simulink, Microsoft.NET Framework 4.5, MS Office 2013 web components, MS Office Professional Plus 2016, MS One Dive, MS Silverlight, MS visual studio enterprise 2015, MS web deploy 3.6, Minitab 16, Mozilla Firefox 50.1.0, MSC Nastran, Notepad ++, Patran 2014, Screen Connect, SIMIO, SolidWorks 2013, Sophos, Xamarin",
+        "supporting_quote": "Experiential Engineering 340 John Bardo Center 328 John Bardo Center 255 Experiential Engineering 340 Software Titles"
+      },
+      "after": {
+        "question": "Which MATLAB version does the stored engineering lab software page list for Experiential Engineering 340?",
+        "reference_answer": "MATLAB R2016b with Simulink",
+        "supporting_quote": "MADYMO 7.6 MATLAB R2016b w/Simulink Microsoft .NET Framework 4.5"
+      }
+    },
+    {
+      "original_case_id": "507af242b90cb352fdf7",
+      "case_id": "b59f52bb4cfc3d40e3d8",
+      "before": {
+        "question": "What is the date of the Welcome Back Event?",
+        "reference_answer": "January 22"
+      },
+      "after": {
+        "question": "Where does the Political Science department events page say its Welcome Back Event was scheduled to take place?",
+        "reference_answer": "Lindquist 417"
+      }
+    },
+    {
+      "original_case_id": "1501cc0f9b9f60d0d9de",
+      "case_id": "1323bab72d3b89d890c9",
+      "before": {
+        "question": "What year are the tutorials on the Electronic Retrieval System (ERS) from?",
+        "reference_answer": "2019",
+        "supporting_quote": "Lisa Simmelink 2019 Documents Level Two Materials Packet"
+      },
+      "after": {
+        "question": "Which two Excel versions are offered for the Electronic Retrieval System on the Kodaly Level Two page?",
+        "reference_answer": "Excel 2007 and Excel 1997-2003",
+        "supporting_quote": "MS Excel 2007 ERS MS Excel 1997-2003 ERS"
+      }
+    },
+    {
+      "original_case_id": "00a65d41149648c0226a",
+      "case_id": "94cb0bf3a406878dff3c",
+      "before": {
+        "question": "What is the title of the person who serves as the President of WSU Tech and VP of Workforce Development for WSU?",
+        "reference_answer": "President of WSU Tech and VP of Workforce Development for WSU"
+      },
+      "after": {
+        "question": "According to the stored WSU leadership page, who is listed as President of WSU Tech and VP of Workforce Development for WSU?",
+        "reference_answer": "Sheree Utash"
+      }
+    }
+  ]
+}

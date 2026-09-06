@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+.venv/
+venv/
+.ipynb_checkpoints/
+data/
+runs/
+*.faiss
+*.sqlite
+*.sqlite-journal
+*.safetensors
+*.bin
+*.log
+*.tgz

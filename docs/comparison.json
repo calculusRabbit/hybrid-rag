@@ -1,0 +1,30 @@
+{
+  "scope": "synthetic development set; not held out; inspect per-case review flags before making accuracy claims",
+  "dataset_sha256": "69d2ac33d81a9d4127206ce46c1111856afabd61ff71e3909b8a94bac09d358f",
+  "cases": 30,
+  "dense": {
+    "n": 30,
+    "source_hit_at_1_count": 9,
+    "source_hit_at_1": 0.3,
+    "source_hit_at_5_count": 17,
+    "source_hit_at_5": 0.5666666666666667,
+    "mrr_at_5": 0.40944444444444444,
+    "exact_evidence_at_5_count": 13,
+    "exact_evidence_at_5": 0.43333333333333335,
+    "median_retrieval_seconds": 0.005634708562865853
+  },
+  "hybrid": {
+    "n": 30,
+    "source_hit_at_1_count": 13,
+    "source_hit_at_1": 0.43333333333333335,
+    "source_hit_at_5_count": 25,
+    "source_hit_at_5": 0.8333333333333334,
+    "mrr_at_5": 0.5927777777777777,
+    "exact_evidence_at_5_count": 21,
+    "exact_evidence_at_5": 0.7,
+    "median_retrieval_seconds": 0.01685657456982881
+  },
+  "method": "MiniLM dense top40 + SQLite FTS5 BM25 top40, RRF k60, max2 passages per source",
+  "script_sha256": "ba0d694b5329d2a9bc1742701aa1edd9b5b09efee843b1dc38b1554664d40cb2",
+  "hybrid_module_sha256": "7e0c4ac900e669a38d604f071750c234148dad274983fd8bbce2900030c6ffc9"
+}

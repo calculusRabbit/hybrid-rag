@@ -1,0 +1,9 @@
+# Use an existing compatible environment first. Do not install into a shared environment.
+# Versions below describe the BeoShock environment used for the initial run.
+torch==2.8.0
+transformers==5.1.0
+sentence-transformers==5.4.1
+faiss-cpu==1.13.2
+accelerate==1.13.0
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5

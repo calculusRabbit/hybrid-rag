@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "unit_tests": 15,
+  "corpus_documents": 13297,
+  "indexed_chunks": 99652,
+  "fixed_questions": 30,
+  "source_hit_at_5_dense": 17,
+  "source_hit_at_5_hybrid": 25,
+  "answer_judge_schema_errors": 0,
+  "standalone_query": "passed",
+  "validation_date": "2026-12-06",
+  "gpu": "NVIDIA A30",
+  "core.py_sha256": "bf8eed5f422177d44c9053ec56e73fcf6d26b03f098df9c581ca4d3712f85ab4",
+  "hybrid.py_sha256": "7e0c4ac900e669a38d604f071750c234148dad274983fd8bbce2900030c6ffc9",
+  "pipeline.py_sha256": "90a8960a8e215628865483cedd700e2728e0e30d9a716354094f6994a4d2933c",
+  "compare_retrieval.py_sha256": "ba0d694b5329d2a9bc1742701aa1edd9b5b09efee843b1dc38b1554664d40cb2",
+  "ask.py_sha256": "9124307e163ec4de073b61ca17b58af7a0831ecff62d53501a8a4cd048d0f48e"
+}

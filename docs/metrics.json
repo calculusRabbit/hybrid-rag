@@ -1,0 +1,19 @@
+{
+  "n": 30,
+  "source_hit_at_1_count": 13,
+  "source_hit_at_1": 0.43333333333333335,
+  "source_hit_at_5_count": 25,
+  "source_hit_at_5": 0.8333333333333334,
+  "mrr_at_5": 0.5927777777777777,
+  "exact_evidence_at_5_count": 21,
+  "exact_evidence_at_5": 0.7,
+  "judge_errors": 0,
+  "judged_cases": 30,
+  "llm_judged_correctness_full_count": 18,
+  "llm_judged_correctness_mean_0_to_2": 1.6,
+  "llm_judged_groundedness_full_count": 26,
+  "llm_judged_groundedness_mean_0_to_2": 1.8666666666666667,
+  "llm_judged_completeness_full_count": 20,
+  "llm_judged_completeness_mean_0_to_2": 1.6666666666666667,
+  "median_retrieval_seconds": 0.01685657456982881
+}
